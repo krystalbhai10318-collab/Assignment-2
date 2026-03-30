@@ -1,0 +1,59 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.hero {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+section {
+    padding: 30px;
+    margin: 10px;
+}
+
+.services {
+    display: flex;
+    gap: 20px;
+}
+
+.service-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    flex: 1;
+}
+
+.testimonial {
+    background: #f4f4f4;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+    margin: 5px 0;
+    padding: 10px;
+}
+
+button {
+    background: #333;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 10px;
+}
